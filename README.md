@@ -12,9 +12,4 @@ Responsive React + Vite portfolio starter.
 ## Build
 Run `npm run build`. The production site is generated in `dist/`.
 
-## Before publishing
-- Confirm every project description and feature against your actual source code.
-- Replace any placeholder repository links with the correct project repositories.
-- Add a real professional photograph only if you want one.
-- Add a downloadable resume only after reviewing the final resume.
-- Deploy the project to Vercel by importing its GitHub repository; framework preset: Vite.
+
